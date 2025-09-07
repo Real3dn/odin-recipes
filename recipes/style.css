@@ -1,0 +1,29 @@
+h1 
+{
+    color: red;
+    background-color: green;
+    text-align: center;
+    padding: 40px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+h3 
+{
+    color: gold;
+    background-color: forestgreen;
+    padding: 20px;
+    text-align: center;
+}
+p{
+    color:green;
+}
+ul{
+    color: brown;
+}
+ol{
+    color: blue;
+}
+.burger
+{
+    color: limegreen;
+}
